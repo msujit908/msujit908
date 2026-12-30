@@ -225,7 +225,7 @@ A production-oriented real-time logistics and dispatch management platform engin
 ## 🎓 Education
 
 - **Indian Institute of Technology, Guwahati**  
-  *M.Tech. — Robotics and Artificial Intelligence* (2025 – Present) | **CGPA: 7.14 (Current)**
+  *M.Tech. — Robotics and Artificial Intelligence* (2025 – Present) | **CGPA: 7.81 (Current)**
 - **DAV Institute of Engineering and Technology, Palamu**  
   *B.Tech. — Computer Science and Engineering* (2019 – 2022) | **CGPA: 8.75**
 - **Government Polytechnic, Latehar**  
